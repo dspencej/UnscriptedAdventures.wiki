@@ -51,6 +51,7 @@
 11. **Newman, P., & Liu, Y. (2022).**
     *Generating Descriptive and Rules-Adhering Spells for Dungeons & Dragons Fifth Edition.*
     - Discusses generating in-game spells adhering to D&D rules, which could be applied to the mechanics generation in UnscriptedAdventures.
+    - https://aclanthology.org/2022.games-1.7.pdf
 
 12. **Yuan, Y., Cao, J., Wang, R., & Yarosh, S. (2021).**
     *Tabletop Games in the Age of Remote Collaboration: Design Opportunities for a Socially Connected Game Experience.*
