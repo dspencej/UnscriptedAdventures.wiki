@@ -1,7 +1,3 @@
-# UnscriptedAdventures Wiki
-
----
-
 Welcome to the **UnscriptedAdventures** development wiki! This page will guide developers through the project’s structure, core components, and architecture, helping you understand how the system works and how to contribute effectively.
 
 ## Table of Contents
