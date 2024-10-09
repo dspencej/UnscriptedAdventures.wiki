@@ -61,7 +61,7 @@ To begin your adventure with **UnscriptedAdventures**, follow these steps:
 
 ## Key Pages
 
-- [Developer's Guide](Developer-Wiki.md): Explore the architecture, core components, and best practices for contributing to **UnscriptedAdventures**.
+- [Developer's Guide](https://github.com/dspencej/UnscriptedAdventures/wiki/Developer-Wiki): Explore the architecture, core components, and best practices for contributing to **UnscriptedAdventures**.
 - [FAQ](FAQ.md): Frequently asked questions about getting started, gameplay, and technical issues.
 - [Known Issues](Issues.md): A list of current bugs, troubleshooting tips, and workarounds.
 
