@@ -46,7 +46,7 @@ To begin your adventure with **UnscriptedAdventures**, follow these steps:
    - Get the latest version of the game from GitHub by cloning the repository to your local machine.
    
 2. **Install the Required Dependencies**:
-   - UnscriptedAdventures runs on Python 3.7+ and Flask. Check out the [Getting Started Guide](Developer-Wiki.md#getting-started) for installation instructions.
+   - UnscriptedAdventures runs on Python 3.7+ and Flask. Check out the [Getting Started Guide](https://github.com/dspencej/UnscriptedAdventures/wiki/Getting-Started-Guide) for installation instructions.
 
 3. **Create Your First Character**:
    - Use the Character Creation System to develop your in-game character. Customize everything from race and class to unique backstories that will affect gameplay.
@@ -62,8 +62,8 @@ To begin your adventure with **UnscriptedAdventures**, follow these steps:
 ## Key Pages
 
 - [Developer's Guide](https://github.com/dspencej/UnscriptedAdventures/wiki/Developer-Wiki): Explore the architecture, core components, and best practices for contributing to **UnscriptedAdventures**.
-- [FAQ](FAQ.md): Frequently asked questions about getting started, gameplay, and technical issues.
-- [Known Issues](Issues.md): A list of current bugs, troubleshooting tips, and workarounds.
+- [FAQ](https://github.com/dspencej/UnscriptedAdventures/wiki/FAQ): Frequently asked questions about getting started, gameplay, and technical issues.
+- [Known Issues](https://github.com/dspencej/UnscriptedAdventures/issues): A list of current bugs, troubleshooting tips, and workarounds.
 
 ---
 
@@ -71,8 +71,9 @@ To begin your adventure with **UnscriptedAdventures**, follow these steps:
 
 We welcome contributions from the community! If you're interested in contributing to **UnscriptedAdventures**, check out the [Developer's Guide](https://github.com/dspencej/UnscriptedAdventures/wiki/Developer-Wiki) to get started.
 
-- [How to Contribute](https://github.com/dspencej/UnscriptedAdventures/wiki/Developer-Wiki#contributing)
-- [Submit a Bug or Feature Request](https://github.com/dspencej/UnscriptedAdventures/issues/new)
+- [How to Contribute](https://github.com/dspencej/UnscriptedAdventures/wiki/How-to-Contribute)
+- [Submit a Bug Report](https://github.com/dspencej/UnscriptedAdventures/issues/new?assignees=&labels=&template=bug_report.md&title=Bug%3A)  
+- [Submit a Feature Request](https://github.com/dspencej/UnscriptedAdventures/issues/new?assignees=&labels=&template=feature_request.md&title=Feature+Request%3A)
 
 ---
 
