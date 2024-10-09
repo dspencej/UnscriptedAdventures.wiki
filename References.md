@@ -26,6 +26,7 @@
 6. **Louis, A., & Sutton, C. (2018).**
    *Deep Dungeons and Dragons: Learning Character-Action Interactions from Role-Playing Game Transcripts.*
    - This research focuses on learning from role-playing game transcripts to model character interactions, which could improve UnscriptedAdventures' ability to simulate realistic character actions.
+   - https://aclanthology.org/N18-2111.pdf
 
 7. **Zhou, P., et al. (2023).**
    *I Cast Detect Thoughts: Learning to Converse and Guide with Intents and Theory-of-Mind in Dungeons and Dragons.*
