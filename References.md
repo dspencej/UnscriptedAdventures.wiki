@@ -1,6 +1,7 @@
 1. **Ammanabrolu, P., Cheung, W., Tu, D., Broniec, W., & Riedl, M. (2020).**
    *Bringing Stories Alive: Generating Interactive Fiction Worlds.*
    - This paper discusses generating interactive fiction using AI, focusing on creating coherent and engaging narrative worlds, which could be useful for narrative generation in UnscriptedAdventures.
+   - https://arxiv.org/pdf/2001.10161
 2. **Acharya, D., Mateas, M., & Wardrip-Fruin, N. (2021).**
    *Interviews Towards Designing Support Tools for TTRPG Game Masters.*
    - A study that explores support tools for tabletop role-playing games (TTRPG), which could provide insights into how to design AI systems that assist in TTRPGs.
