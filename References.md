@@ -31,6 +31,7 @@
 7. **Zhou, P., et al. (2023).**
    *I Cast Detect Thoughts: Learning to Converse and Guide with Intents and Theory-of-Mind in Dungeons and Dragons.*
    - A study on using LLMs to model player intentions and theory of mind in D&D, which could inform how UnscriptedAdventures manages player decisions and in-game NPC responses.
+   - https://aclanthology.org/2023.acl-long.624.pdf
 
 8. **Kreminski, M., Dickinson, M., Wardrip-Fruin, N., & Mateas, M. (2022).**
    *Loose Ends: A Mixed-Initiative Creative Interface for Playful Storytelling.*
