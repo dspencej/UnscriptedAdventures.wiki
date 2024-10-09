@@ -16,6 +16,7 @@
 4. **Callison-Burch, C., et al. (2022).**
    *Dungeons and Dragons as a Dialogue Challenge for Artificial Intelligence.*
    - This paper frames D&D as a dialogue challenge for AI, exploring how LLMs can predict player utterances based on game context, relevant to player interaction handling in UnscriptedAdventures.
+   - https://aclanthology.org/2022.emnlp-main.637.pdf
 
 5. **Rameshkumar, R., & Bailey, P. (2020).**
    *Storytelling with Dialogue: A Critical Role Dungeons and Dragons Dataset.*
