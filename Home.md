@@ -69,7 +69,7 @@ To begin your adventure with **UnscriptedAdventures**, follow these steps:
 
 ## Contributing
 
-We welcome contributions from the community! If you're interested in contributing to **UnscriptedAdventures**, check out the [Developer's Guide](Developer-Wiki.md) to get started.
+We welcome contributions from the community! If you're interested in contributing to **UnscriptedAdventures**, check out the [Developer's Guide](https://github.com/dspencej/UnscriptedAdventures/wiki/Developer-Wiki) to get started.
 
 - [How to Contribute](https://github.com/dspencej/UnscriptedAdventures/wiki/Developer-Wiki#contributing)
 - [Submit a Bug or Feature Request](https://github.com/dspencej/UnscriptedAdventures/issues/new)
