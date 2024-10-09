@@ -21,6 +21,7 @@
 5. **Rameshkumar, R., & Bailey, P. (2020).**
    *Storytelling with Dialogue: A Critical Role Dungeons and Dragons Dataset.*
    - This paper presents a dataset from Dungeons and Dragons gameplay, exploring how AI can learn from real TTRPG dialogue. It’s a valuable resource for understanding how narrative AI can interact with complex human dialogue.
+  - https://aclanthology.org/2020.acl-main.459.pdf
 
 6. **Louis, A., & Sutton, C. (2018).**
    *Deep Dungeons and Dragons: Learning Character-Action Interactions from Role-Playing Game Transcripts.*
