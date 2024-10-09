@@ -36,6 +36,7 @@
 8. **Kreminski, M., Dickinson, M., Wardrip-Fruin, N., & Mateas, M. (2022).**
    *Loose Ends: A Mixed-Initiative Creative Interface for Playful Storytelling.*
    - This paper discusses a creative storytelling interface where AI collaborates with human writers. It offers insights into mixed-initiative systems relevant to collaborative storytelling in UnscriptedAdventures.
+   - https://ojs.aaai.org/index.php/AIIDE/article/view/21955/21724
 
 9. **Samuel, B., Mateas, M., & Wardrip-Fruin, N. (2016).**
    *The Design of Writing Buddy: A Mixed-Initiative Approach Towards Computational Story Collaboration.*
