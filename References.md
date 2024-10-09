@@ -41,6 +41,7 @@
 9. **Samuel, B., Mateas, M., & Wardrip-Fruin, N. (2016).**
    *The Design of Writing Buddy: A Mixed-Initiative Approach Towards Computational Story Collaboration.*
    - Describes a co-writing system that could inspire the development of AI-assisted story generation in UnscriptedAdventures.
+   - http://www.ben-samuel.com/wp-content/uploads/2016/09/icids-2016-prototype.pdf
 
 10. **Perez, M. R. B., Eisemann, E., & Bidarra, R. (2021).**
     *A Synset-Based Recommender Method for Mixed-Initiative Narrative World Creation.*
