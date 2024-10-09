@@ -34,3 +34,6 @@
 12. **Yuan, Y., Cao, J., Wang, R., & Yarosh, S. (2021).**
     *Tabletop Games in the Age of Remote Collaboration: Design Opportunities for a Socially Connected Game Experience.*
     - This paper discusses the shift to online TTRPG play during the COVID-19 pandemic and could provide insights into designing engaging online experiences for single-player RPGs.
+13. **Zhu, A., Martin, L., Head, A., & Callison-Burch, C. (2023).**
+    *CALYPSO: LLMs as Dungeon Master's Assistants.*
+    - This paper presents the CALYPSO system, a tool to assist Dungeon Masters with real-time support in generating encounters, narrative guidance, and maintaining narrative consistency. It provides useful insights for designing LLM-based RPG systems like UnscriptedAdventures.
