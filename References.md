@@ -46,6 +46,7 @@
 10. **Perez, M. R. B., Eisemann, E., & Bidarra, R. (2021).**
     *A Synset-Based Recommender Method for Mixed-Initiative Narrative World Creation.*
     - A recommender system for narrative world creation, relevant to the dynamic world-building in UnscriptedAdventures.
+    - https://link.springer.com/content/pdf/10.1007/978-3-030-92300-6.pdf
 
 11. **Newman, P., & Liu, Y. (2022).**
     *Generating Descriptive and Rules-Adhering Spells for Dungeons & Dragons Fifth Edition.*
