@@ -5,6 +5,7 @@
 2. **Acharya, D., Mateas, M., & Wardrip-Fruin, N. (2021).**
    *Interviews Towards Designing Support Tools for TTRPG Game Masters.*
    - A study that explores support tools for tabletop role-playing games (TTRPG), which could provide insights into how to design AI systems that assist in TTRPGs.
+   - https://eis.ucsc.edu/papers/Acharya_ICIDS2021.pdf
 3. **Brown, T., et al. (2020).**
    *Language Models are Few-Shot Learners.*
    - This paper introduces GPT-3 and discusses its few-shot learning capabilities, which are foundational to many current LLM applications like UnscriptedAdventures.
